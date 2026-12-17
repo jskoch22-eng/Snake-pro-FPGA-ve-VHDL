@@ -1,6 +1,6 @@
 # Snake-pro-FPGA-ve-VHDL
 S tezkym srdcem a pivem v ruce sem pridavam tuhle zrudnost co jsme vytvorili pro predmet KEI/PLO.
-Predne chci varovat ze to neni pro slabe povahy a chci se omluvit vsem co rozumi jazyku VHDL. Buh me za tohle jiste po pravu potrtesta.
+Predne chci varovat ze to neni pro slabe povahy a chci se omluvit vsem co rozumi jazyku VHDL. Buh me za tohle jiste po pravu potresta.
 
 Pokud to neni jasne z komentaru v kodu, nemam k tomuhle jazyku kladnej vztah (dejte mi cecko prosim).
 
